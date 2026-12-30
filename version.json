@@ -1,7 +1,7 @@
 {
-    "versionCode":  9,
-    "versionName":  "0.1.8",
-    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.8/ONIXWAVE-0.1.8.apk",
-    "sha256":  "2f1fcce5040b13c64fb7ea92375f69a3c410d3093ddaaa94fcf2309e12e13cd1",
-    "notes":  "Textos corregidos, escaner QR sin la linea rosa y aviso de actualizacion al entrar a la app."
+    "versionCode":  10,
+    "versionName":  "0.1.9",
+    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.9/ONIXWAVE-0.1.9.apk",
+    "sha256":  "c637f4e02919a06430dfa12876ce9ea263cdc7e0110dcdad405ca070c193631b",
+    "notes":  "Receptor ONIXWAVE TV Samsung: escanea el QR de la TV, portada de cada cancion y ondas al ritmo real."
 }
