@@ -1,7 +1,7 @@
 {
-    "versionCode":  18,
-    "versionName":  "0.1.17",
-    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.17/ONIXWAVE-0.1.17.apk",
-    "sha256":  "b683eb53dcb19a501fee0f663abab9b3427303580551aa8cc2bc475cd0ef535e",
+    "versionCode":  19,
+    "versionName":  "0.1.18",
+    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.18/ONIXWAVE-0.1.18.apk",
+    "sha256":  "b7260c4a018f4e6d350e5668fb3292e3f869c5973b33cea12b2a01f5bd48272e",
     "notes":  "La TV retoma la posicion real si el audio se congela, sin volver a cero."
 }
