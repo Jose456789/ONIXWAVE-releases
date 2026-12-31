@@ -1,7 +1,7 @@
 {
-    "versionCode":  13,
-    "versionName":  "0.1.12",
-    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.12/ONIXWAVE-0.1.12.apk",
-    "sha256":  "8dce2c5dcf143056ff3ebb5f1e948628aae5ec66d5d127d8875495ebcfdd381c",
-    "notes":  "TV Samsung: AAC por InnerTubeX, sin publicar formatos que la TV no suena."
+    "versionCode":  14,
+    "versionName":  "0.1.13",
+    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.13/ONIXWAVE-0.1.13.apk",
+    "sha256":  "7102da47d3d46196956e4cd672f10b67f33a1763a2ac0820e228db8653962ce8",
+    "notes":  "TV Samsung: audio continuo sin cortes; volumen del celular no afecta la TV."
 }

@@ -3,10 +3,10 @@
 Repo publico solo para actualizaciones de ONIXWAVE: el APK oficial y
 `version.json`. No contiene codigo fuente ni claves.
 
-Version actual: **0.1.12**
+Version actual: **0.1.13**
 
-- Descarga: https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.12/ONIXWAVE-0.1.12.apk
-- SHA256: `8dce2c5dcf143056ff3ebb5f1e948628aae5ec66d5d127d8875495ebcfdd381c`
+- Descarga: https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.13/ONIXWAVE-0.1.13.apk
+- SHA256: `7102da47d3d46196956e4cd672f10b67f33a1763a2ac0820e228db8653962ce8`
 
 Desde ONIXWAVE 0.1.7 la app avisa dentro cuando hay una version nueva y la
 descarga para instalar (Android pide tu toque final en Actualizar).
