@@ -1,7 +1,7 @@
 {
-    "versionCode":  16,
-    "versionName":  "0.1.15",
-    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.15/ONIXWAVE-0.1.15.apk",
-    "sha256":  "80f9170aee6031af3d10c901c674cafc332f488a2e8742f79364b75922801ae9",
+    "versionCode":  17,
+    "versionName":  "0.1.16",
+    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.16/ONIXWAVE-0.1.16.apk",
+    "sha256":  "6eac7e94d348672f602e76375c176e4b5d8eb83a5b5b226f7eff157afca97dc3",
     "notes":  "Corrige el cierre al conectar con la TV y darle play."
 }
