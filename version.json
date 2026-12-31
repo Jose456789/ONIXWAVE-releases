@@ -1,7 +1,7 @@
 {
-    "versionCode":  12,
-    "versionName":  "0.1.11",
-    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.11/ONIXWAVE-0.1.11.apk",
-    "sha256":  "baa8f11d13a00c568372cbc78107900479323f4914ed4e18e587533438011177",
-    "notes":  "TV Samsung: audio corregido, pausa con el control y pantalla apagada sigue sonando."
+    "versionCode":  13,
+    "versionName":  "0.1.12",
+    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.12/ONIXWAVE-0.1.12.apk",
+    "sha256":  "8dce2c5dcf143056ff3ebb5f1e948628aae5ec66d5d127d8875495ebcfdd381c",
+    "notes":  "TV Samsung: AAC por InnerTubeX, sin publicar formatos que la TV no suena."
 }
