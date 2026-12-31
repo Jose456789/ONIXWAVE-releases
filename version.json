@@ -1,7 +1,7 @@
 {
-    "versionCode":  15,
-    "versionName":  "0.1.14",
-    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.14/ONIXWAVE-0.1.14.apk",
-    "sha256":  "5e929411a077e838285f5902d7cfc5426ebfe72449c34da2832cfd9acd72cbcf",
-    "notes":  "TV Samsung: QR siempre al abrir, sin pantalla trabada en Buscando."
+    "versionCode":  16,
+    "versionName":  "0.1.15",
+    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.15/ONIXWAVE-0.1.15.apk",
+    "sha256":  "80f9170aee6031af3d10c901c674cafc332f488a2e8742f79364b75922801ae9",
+    "notes":  "Corrige el cierre al conectar con la TV y darle play."
 }
