@@ -3,5 +3,5 @@
     "versionName":  "0.1.16",
     "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.16/ONIXWAVE-0.1.16.apk",
     "sha256":  "6eac7e94d348672f602e76375c176e4b5d8eb83a5b5b226f7eff157afca97dc3",
-    "notes":  "Corrige el cierre al conectar con la TV y darle play."
+    "notes":  "La TV retoma la posicion real si el audio se congela, sin volver a cero."
 }
