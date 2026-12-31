@@ -1,7 +1,7 @@
 {
-    "versionCode":  14,
-    "versionName":  "0.1.13",
-    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.13/ONIXWAVE-0.1.13.apk",
-    "sha256":  "7102da47d3d46196956e4cd672f10b67f33a1763a2ac0820e228db8653962ce8",
-    "notes":  "TV Samsung: audio continuo sin cortes; volumen del celular no afecta la TV."
+    "versionCode":  15,
+    "versionName":  "0.1.14",
+    "apkUrl":  "https://github.com/Jose456789/ONIXWAVE-releases/releases/download/v0.1.14/ONIXWAVE-0.1.14.apk",
+    "sha256":  "5e929411a077e838285f5902d7cfc5426ebfe72449c34da2832cfd9acd72cbcf",
+    "notes":  "TV Samsung: QR siempre al abrir, sin pantalla trabada en Buscando."
 }
